@@ -1,4 +1,4 @@
-# 🔥 EmberCast
+# 🔥 Forest Fire Prediction
 
 ### Forecasting forest fires with machine learning, before the first spark spreads
 
@@ -7,7 +7,7 @@
 ![License](https://img.shields.io/badge/License-MIT-green)
 ![Status](https://img.shields.io/badge/Status-Academic%20Project-lightgrey)
 
-**EmberCast** is a machine learning project that predicts whether a forest fire is likely to occur from environmental conditions such as oxygen level, temperature and humidity. It compares six classification algorithms, tunes them with K-fold cross-validation and grid search, and picks the best performer for prediction.
+**Forest Fire Prediction** is a machine learning project that predicts whether a forest fire is likely to occur from environmental conditions such as oxygen level, temperature and humidity. It compares six classification algorithms, tunes them with K-fold cross-validation and grid search, and picks the best performer for prediction.
 
 It began as a B.E. major project at Terna Engineering College (University of Mumbai, 2022-23) and led to a research paper, *"Machine Learning Based Forest Fire Prediction: A Comparative Approach"*.
 
