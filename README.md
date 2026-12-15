@@ -1,4 +1,4 @@
-# 🔥 EmberCast
+# 🔥 WildfireSense
 
 ### Forecasting forest fires with machine learning, before the first spark spreads
 
@@ -7,7 +7,7 @@
 ![License](https://img.shields.io/badge/License-MIT-green)
 ![Status](https://img.shields.io/badge/Status-Academic%20Project-lightgrey)
 
-**EmberCast** is a machine learning project that predicts whether a forest fire is likely to occur from environmental conditions such as oxygen level, temperature and humidity. It compares six classification algorithms, tunes them with K-fold cross-validation and grid search, and picks the best performer for prediction.
+**WildfireSense** is a machine learning project that predicts whether a forest fire is likely to occur from environmental conditions such as oxygen level, temperature and humidity. It compares six classification algorithms, tunes them with K-fold cross-validation and grid search, and picks the best performer for prediction.
 
 It began as a B.E. major project at Terna Engineering College (University of Mumbai, 2022-23) and led to a research paper, *"Machine Learning Based Forest Fire Prediction: A Comparative Approach"*.
 
@@ -15,7 +15,7 @@ It began as a B.E. major project at Terna Engineering College (University of Mum
 
 ## Why this project?
 
-Wildfires destroy forests, threaten wildlife and communities, and worsen climate change. Most existing work depends on satellite imagery. EmberCast takes a lighter approach: it uses meteorological and environmental parameters, so it can run on low-memory machines and give instant predictions.
+Wildfires destroy forests, threaten wildlife and communities, and worsen climate change. Most existing work depends on satellite imagery. WildfireSense takes a lighter approach: it uses meteorological and environmental parameters, so it can run on low-memory machines and give instant predictions.
 
 ## Features
 
@@ -37,7 +37,7 @@ Wildfires destroy forests, threaten wildlife and communities, and worsen climate
 
 ## Methodology
 
-![EmberCast methodology flowchart](docs/images/flowchart.jpg)
+![WildfireSense methodology flowchart](docs/images/flowchart.jpg)
 
 1. **Preprocessing:** remove duplicates and null values.
 2. **Split:** stratified 80/20 train/test split.
@@ -122,7 +122,7 @@ The closer a curve hugs the top-left corner, the better the model separates fire
 
 ![Validation against other researchers on Dataset 1](docs/images/d1_validation.png)
 
-- At 96.88%, EmberCast's SVC beats Extreme Learning Machine (85.42%), Logistic Regression (86.9%) and a tuned model from another study (91.2%), a margin of about 5.7 points over the next best.
+- At 96.88%, WildfireSense's SVC beats Extreme Learning Machine (85.42%), Logistic Regression (86.9%) and a tuned model from another study (91.2%), a margin of about 5.7 points over the next best.
 
 **Dataset 2**
 
@@ -138,7 +138,7 @@ The closer a curve hugs the top-left corner, the better the model separates fire
 ## Project structure
 
 ```
-EmberCast/
+WildfireSense/
 ├── data/
 │   └── Forest_fire.csv      # sample dataset
 ├── docs/images/             # figures used in this README
@@ -155,8 +155,8 @@ EmberCast/
 
 ```bash
 # 1. Clone the repository
-git clone https://github.com/janhvipawar01/EmberCast.git
-cd EmberCast
+git clone https://github.com/janhvipawar01/WildfireSense.git
+cd WildfireSense
 
 # 2. (Optional) create a virtual environment
 python -m venv venv
