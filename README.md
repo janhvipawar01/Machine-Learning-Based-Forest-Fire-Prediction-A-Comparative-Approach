@@ -198,7 +198,7 @@ Janhvi Pawar, Disha Shetty, Aparna Ajith, Sakshi Jadhav and Rohini Patil, *"Mach
 
 ## Team
 
-Developed at **Terna Engineering College, Navi Mumbai** (University of Mumbai), Department of Computer Engineering, 2022-23.
+Developed at **University of Mumbai**, Department of Computer Engineering, 2022-23.
 
 - Janhvi Pawar
 - Disha Shetty
