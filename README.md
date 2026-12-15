@@ -9,8 +9,6 @@
 
 **WildfireSense** is a machine learning project that predicts whether a forest fire is likely to occur from environmental conditions such as oxygen level, temperature and humidity. It compares six classification algorithms, tunes them with K-fold cross-validation and grid search, and picks the best performer for prediction.
 
-It began as a B.E. major project at Terna Engineering College (University of Mumbai, 2022-23) and led to a research paper, *"Machine Learning Based Forest Fire Prediction: A Comparative Approach"*.
-
 ---
 
 ## Why this project?
